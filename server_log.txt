@@ -1,0 +1,46 @@
+
+> world-of-farmcraft@1.0.0 start
+> node server/launch.js
+
+Starting World of Farmcraft server...
+Settings loaded successfully
+Starting to load map tiles in memory...
+10201 map tiles successfully loaded in memory!
+Server running on port 1337
+Environment: development
+Plants initialized
+Buildings initialized
+SMTP connection error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-49268fd9f2esm75297055e9.5 - gsmtp
+Login successful: kozerlak@gmail.com
+User connected: 4
+User disconnected: 4
+User connected: 4
+User disconnected: 4
+User connected: 4
+User disconnected: 4
+User connected: 4
+User disconnected: 4
+User connected: 4
+User disconnected: 4
+User connected: 4
+User disconnected: 4
+User connected: 4
+Database error on inserting new tiles: Error: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '? ON DUPLICATE KEY UPDATE id_tile=id_tile' at line 1
+    at query (file:///C:/Users/kozer/Downloads/test1/server/lib/db.js:23:32)
+    at saveGeneratedTiles (file:///C:/Users/kozer/Downloads/test1/server/lib/map.js:341:13)
+    at generateMapSync (file:///C:/Users/kozer/Downloads/test1/server/lib/map.js:319:3)
+    at Object.getMap (file:///C:/Users/kozer/Downloads/test1/server/lib/map.js:281:5)
+    at Socket.<anonymous> (file:///C:/Users/kozer/Downloads/test1/server/lib/router.js:37:37)
+    at Socket.emit (node:events:509:28)
+    at Socket.emitUntyped (C:\Users\kozer\Downloads\test1\node_modules\socket.io\dist\typed-events.js:69:22)
+    at C:\Users\kozer\Downloads\test1\node_modules\socket.io\dist\socket.js:697:39
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11) {
+  code: 'ER_PARSE_ERROR',
+  errno: 1064,
+  sqlState: '42000',
+  sqlMessage: "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '? ON DUPLICATE KEY UPDATE id_tile=id_tile' at line 1",
+  sql: 'INSERT INTO wof_tile (type, xpos, ypos, humidity, fertility) VALUES ? ON DUPLICATE KEY UPDATE id_tile=id_tile'
+}
+User disconnected: 4
+User connected: 4
